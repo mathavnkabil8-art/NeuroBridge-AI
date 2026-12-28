@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%" style="background:#F8FAFC; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <rect x="30" y="25" width="940" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="60" y="62" font-size="20" font-weight="800" fill="#17243A">BIOLOGICAL NEURON LEARNING &amp; SIGNAL TRANSDUCTION WORKFLOW</text>
+  <text x="730" y="61" font-size="12" font-weight="600" fill="#64748B">8-Stage Signal Propagation Pipeline</text>
+
+  <!-- 4 Core Functional Stages -->
+  <!-- Stage A: Reception -->
+  <g transform="translate(40, 115)">
+    <rect width="210" height="230" rx="8" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="210" height="38" rx="8" fill="#F0F9FF"/>
+    <text x="105" y="25" font-size="13" font-weight="800" fill="#0369A1" text-anchor="middle">PHASE 1: RECEPTION</text>
+    
+    <text x="15" y="65" font-size="12" font-weight="700" fill="#17243A">Dendritic Synapses</text>
+    <text x="15" y="85" font-size="11" fill="#64748B">• Presynaptic neurotransmitters diffuse across 20-40 nm synaptic cleft.</text>
+    <text x="15" y="120" font-size="11" fill="#64748B">• Ligand-gated channels open; Na+ or Cl- ions permeate.</text>
+    <text x="15" y="160" font-size="11" fill="#64748B">• Graded postsynaptic potentials (EPSP / IPSP) generated.</text>
+    <rect x="15" y="190" width="180" height="26" rx="4" fill="#E0F2FE"/>
+    <text x="25" y="207" font-size="10.5" font-weight="700" fill="#0369A1">Continuous &amp; Graded Signal</text>
+  </g>
+
+  <line x1="250" y1="230" x2="275" y2="230" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage B: Integration -->
+  <g transform="translate(280, 115)">
+    <rect width="210" height="230" rx="8" fill="#FFFFFF" stroke="#818CF8" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="210" height="38" rx="8" fill="#EEF2FF"/>
+    <text x="105" y="25" font-size="13" font-weight="800" fill="#4338CA" text-anchor="middle">PHASE 2: INTEGRATION</text>
+    
+    <text x="15" y="65" font-size="12" font-weight="700" fill="#17243A">Soma Summation</text>
+    <text x="15" y="85" font-size="11" fill="#64748B">• Spatial summation combines inputs from multiple dendrites.</text>
+    <text x="15" y="120" font-size="11" fill="#64748B">• Temporal summation combines rapid successive inputs.</text>
+    <text x="15" y="160" font-size="11" fill="#64748B">• Net depolarizing current flows toward axon hillock.</text>
+    <rect x="15" y="190" width="180" height="26" rx="4" fill="#E0E7FF"/>
+    <text x="25" y="207" font-size="10.5" font-weight="700" fill="#4338CA">Passive Electrotonic Current</text>
+  </g>
+
+  <line x1="490" y1="230" x2="515" y2="230" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage C: Triggering -->
+  <g transform="translate(520, 115)">
+    <rect width="210" height="230" rx="8" fill="#FFFFFF" stroke="#F43F5E" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="210" height="38" rx="8" fill="#FFF1F2"/>
+    <text x="105" y="25" font-size="13" font-weight="800" fill="#BE123C" text-anchor="middle">PHASE 3: THRESHOLDING</text>
+    
+    <text x="15" y="65" font-size="12" font-weight="700" fill="#17243A">Axon Hillock Gate</text>
+    <text x="15" y="85" font-size="11" fill="#64748B">• High density of voltage-gated Nav channels (~1000/μm²).</text>
+    <text x="15" y="120" font-size="11" fill="#64748B">• V_m crosses ~ -55 mV threshold: massive Na+ influx.</text>
+    <text x="15" y="160" font-size="11" fill="#64748B">• All-or-none ~100 mV action potential spike triggered.</text>
+    <rect x="15" y="190" width="180" height="26" rx="4" fill="#FFE4E6"/>
+    <text x="25" y="207" font-size="10.5" font-weight="700" fill="#BE123C">All-or-None Decision Gate</text>
+  </g>
+
+  <line x1="730" y1="230" x2="755" y2="230" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage D: Transmission -->
+  <g transform="translate(760, 115)">
+    <rect width="200" height="230" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="200" height="38" rx="8" fill="#ECFDF5"/>
+    <text x="100" y="25" font-size="13" font-weight="800" fill="#047857" text-anchor="middle">PHASE 4: TRANSMISSION</text>
+    
+    <text x="15" y="65" font-size="12" font-weight="700" fill="#17243A">Axon &amp; Terminals</text>
+    <text x="15" y="85" font-size="11" fill="#64748B">• Saltatory conduction jumps node to node (100 m/s).</text>
+    <text x="15" y="120" font-size="11" fill="#64748B">• Action potential arrives at axon terminals.</text>
+    <text x="15" y="160" font-size="11" fill="#64748B">• Cav channels open; synaptic vesicles exocytose.</text>
+    <rect x="15" y="190" width="170" height="26" rx="4" fill="#D1FAE5"/>
+    <text x="25" y="207" font-size="10.5" font-weight="700" fill="#047857">Chemical Exocytosis</text>
+  </g>
+
+  <!-- Biological vs Artificial Learning Bridge Table -->
+  <g transform="translate(40, 375)">
+    <rect width="920" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="920" height="40" rx="10" fill="#EEF2FF"/>
+    <text x="30" y="26" font-size="14" font-weight="800" fill="#1E3A8A">BIOLOGICAL VS ARTIFICIAL NEURONAL COMPUTATION MATRIX</text>
+
+    <!-- Column Headers -->
+    <text x="30" y="65" font-size="12" font-weight="700" fill="#64748B">COMPUTATIONAL STAGE</text>
+    <text x="250" y="65" font-size="12" font-weight="700" fill="#2563EB">BIOLOGICAL NEURON (LIF MODEL)</text>
+    <text x="610" y="65" font-size="12" font-weight="700" fill="#7C3AED">ARTIFICIAL NEURON (PERCEPTRON)</text>
+
+    <line x1="20" y1="75" x2="900" y2="75" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <text x="30" y="98" font-size="11.5" font-weight="600" fill="#17243A">1. Input Transduction</text>
+    <text x="250" y="98" font-size="11" fill="#334155">Neurotransmitter binding across thousands of dendritic spines</text>
+    <text x="610" y="98" font-size="11" fill="#334155">Scalar floating-point feature vector x = [x1, x2, ..., xn]</text>
+
+    <!-- Row 2 -->
+    <text x="30" y="128" font-size="11.5" font-weight="600" fill="#17243A">2. Signal Integration</text>
+    <text x="250" y="128" font-size="11" fill="#334155">Continuous spatio-temporal summation &amp; leak: tau_m dV/dt</text>
+    <text x="610" y="128" font-size="11" fill="#334155">Linear matrix dot-product plus bias: z = w·x + b</text>
+
+    <!-- Row 3 -->
+    <text x="30" y="158" font-size="11.5" font-weight="600" fill="#17243A">3. Firing &amp; Threshold</text>
+    <text x="250" y="158" font-size="11" fill="#334155">All-or-none action potential triggered when V_m &gt;= -55 mV</text>
+    <text x="610" y="158" font-size="11" fill="#334155">Activation function non-linearity: y = Sigmoid / ReLU / Step</text>
+
+    <!-- Row 4 -->
+    <text x="30" y="188" font-size="11.5" font-weight="600" fill="#17243A">4. Temporal Dynamics</text>
+    <text x="250" y="188" font-size="11" fill="#334155">Strict absolute &amp; relative refractory periods limit f_max</text>
+    <text x="610" y="188" font-size="11" fill="#334155">Memoryless feedforward operation; no refractory ceiling</text>
+
+    <!-- Row 5 -->
+    <text x="30" y="218" font-size="11.5" font-weight="600" fill="#17243A">5. Learning Paradigm</text>
+    <text x="250" y="218" font-size="11" fill="#334155">Hebbian STDP: "Neurons that fire together, wire together"</text>
+    <text x="610" y="218" font-size="11" fill="#334155">Backpropagation &amp; gradient descent with global loss function</text>
+  </g>
+</svg>

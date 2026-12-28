@@ -1,0 +1,7 @@
+preset_name,V_rest,V_thresh,V_reset,tau_m,R_m,I_inj,t_ref,duration,dt,expected_spikes,notes
+Standard Tonic Spiking,-70.0,-55.0,-70.0,20.0,10.0,2.2,3.0,150.0,0.1,6,Regular rhythmic spiking pattern
+Subthreshold Passive Charging,-70.0,-55.0,-70.0,20.0,10.0,1.0,3.0,100.0,0.1,0,Asymptote below firing threshold
+Fast-Spiking Interneuron,-70.0,-52.0,-65.0,10.0,8.0,3.5,1.2,120.0,0.05,24,High frequency spike train
+Strong Refractory Suppression,-70.0,-55.0,-75.0,25.0,10.0,2.8,8.0,150.0,0.1,8,Spike rate capped by long refractory period
+Threshold Boundary Test,-70.0,-55.0,-70.0,20.0,10.0,1.5,3.0,100.0,0.1,0,Critical rheobase current boundary (R_m*I_inj = 15 mV)
+Suprathreshold Burst Test,-70.0,-55.0,-70.0,20.0,10.0,4.0,2.0,100.0,0.1,12,High injection driving sustained spikes

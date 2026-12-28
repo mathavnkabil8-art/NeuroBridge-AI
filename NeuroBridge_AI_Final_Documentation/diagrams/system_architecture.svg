@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%" style="background:#F8FAFC; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Title Header -->
+  <rect x="30" y="25" width="940" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="60" y="62" font-size="20" font-weight="800" fill="#17243A">NEUROBRIDGE AI — MULTI-TIER SYSTEM ARCHITECTURE</text>
+  <text x="690" y="61" font-size="12" font-weight="600" fill="#64748B">Course: Biology for Engineering | Streamlit 1.52.2</text>
+
+  <!-- LAYER 1: Presentation & Web UI Layer -->
+  <g transform="translate(30, 110)">
+    <rect width="940" height="105" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="12" height="105" rx="3" fill="#2563EB"/>
+    <text x="30" y="32" font-size="15" font-weight="700" fill="#1E3A8A">1. PRESENTATION &amp; USER INTERFACE LAYER (app.py &amp; assets/styles.css)</text>
+    <text x="30" y="52" font-size="12" fill="#64748B">Single-page application orchestrator with centralized session telemetry, sidebar routing, and scientific light design system.</text>
+    
+    <!-- Badges / Components -->
+    <rect x="30" y="65" width="135" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="40" y="84" font-size="11" font-weight="600" fill="#1E40AF">Overview Dashboard</text>
+
+    <rect x="175" y="65" width="135" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="187" y="84" font-size="11" font-weight="600" fill="#1E40AF">Neuron Explorer</text>
+
+    <rect x="320" y="65" width="145" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="330" y="84" font-size="11" font-weight="600" fill="#1E40AF">Action Potential Lab</text>
+
+    <rect x="475" y="65" width="145" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="483" y="84" font-size="11" font-weight="600" fill="#1E40AF">Refractory Period Lab</text>
+
+    <rect x="630" y="65" width="145" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="637" y="84" font-size="11" font-weight="600" fill="#1E40AF">Bio vs Artificial ANN</text>
+
+    <rect x="785" y="65" width="170" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="793" y="84" font-size="11" font-weight="600" fill="#1E40AF">Experiment &amp; Dashboard</text>
+  </g>
+
+  <!-- Connectors Layer 1 to Layer 2 -->
+  <line x1="500" y1="215" x2="500" y2="245" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- LAYER 2: Application Controller & Module Logic -->
+  <g transform="translate(30, 245)">
+    <rect width="940" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="12" height="110" rx="3" fill="#0EA5E9"/>
+    <text x="30" y="32" font-size="15" font-weight="700" fill="#0369A1">2. CONTROLLER &amp; SCIENTIFIC MODULE ROUTING (modules/)</text>
+    <text x="30" y="52" font-size="12" fill="#64748B">Modular view controllers managing parameter validations, callback event loops, preset injection, and telemetry dispatch.</text>
+
+    <rect x="30" y="68" width="205" height="30" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="42" y="88" font-size="11" font-weight="600" fill="#0369A1">neuron_explorer.py (8 Stages)</text>
+
+    <rect x="245" y="68" width="225" height="30" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="257" y="88" font-size="11" font-weight="600" fill="#0369A1">action_potential.py (LIF Solver)</text>
+
+    <rect x="480" y="68" width="225" height="30" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="490" y="88" font-size="11" font-weight="600" fill="#0369A1">refractory_period.py (Subplots)</text>
+
+    <rect x="715" y="68" width="240" height="30" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="725" y="88" font-size="11" font-weight="600" fill="#0369A1">experiment_studio.py (Missions)</text>
+  </g>
+
+  <!-- Connectors Layer 2 to Layer 3 -->
+  <line x1="300" y1="355" x2="300" y2="385" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="700" y1="355" x2="700" y2="385" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- LAYER 3: Core Simulation Engine & Modeling -->
+  <g transform="translate(30, 385)">
+    <rect width="455" height="130" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="12" height="130" rx="3" fill="#16A34A"/>
+    <text x="30" y="32" font-size="15" font-weight="700" fill="#15803D">3A. BIOLOGICAL SIMULATION (simulation/)</text>
+    <text x="30" y="52" font-size="11.5" fill="#64748B">Forward Euler numerical ODE integrator for Leaky Integrate-and-Fire.</text>
+
+    <rect x="30" y="68" width="400" height="24" rx="4" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <text x="40" y="85" font-size="11" font-weight="600" fill="#166534">lif_model.py: tau_m dV/dt = -(V - V_rest) + R_m * I_inj</text>
+
+    <rect x="30" y="96" width="400" height="24" rx="4" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <text x="40" y="113" font-size="11" font-weight="600" fill="#166534">neuron_parameters.py &amp; simulation_engine.py: Boundaries &amp; Results</text>
+  </g>
+
+  <!-- LAYER 3B: Artificial Neural Network Engine -->
+  <g transform="translate(515, 385)">
+    <rect width="455" height="130" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="12" height="130" rx="3" fill="#7C3AED"/>
+    <text x="30" y="32" font-size="15" font-weight="700" fill="#6D28D9">3B. ARTIFICIAL COMPUTATION (simulation/)</text>
+    <text x="30" y="52" font-size="11.5" fill="#64748B">Vectorized scalar dot-product perceptron and activation transforms.</text>
+
+    <rect x="30" y="68" width="400" height="24" rx="4" fill="#FAF5FF" stroke="#F3E8FF"/>
+    <text x="40" y="85" font-size="11" font-weight="600" fill="#581C87">artificial_model.py: z = sum(w_i * x_i) + b | y = f(z)</text>
+
+    <rect x="30" y="96" width="400" height="24" rx="4" fill="#FAF5FF" stroke="#F3E8FF"/>
+    <text x="40" y="113" font-size="11" font-weight="600" fill="#581C87">Activations: Sigmoid, Step (McCulloch-Pitts), ReLU, Tanh</text>
+  </g>
+
+  <!-- Connectors to Visualization Layer -->
+  <line x1="500" y1="515" x2="500" y2="540" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- LAYER 4: Visualization & Rendering Subsystem -->
+  <g transform="translate(30, 540)">
+    <rect width="940" height="85" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="12" height="85" rx="3" fill="#D97706"/>
+    <text x="30" y="28" font-size="14" font-weight="700" fill="#B45309">4. VISUALIZATION &amp; SCIENTIFIC PLOTTING SUBSYSTEM (visualization/ &amp; utils/)</text>
+    
+    <text x="30" y="52" font-size="11.5" fill="#64748B">• Plotly Express/Graph Objects: Interactive membrane voltage traces V_m(t), dual-scenario subplots, f-I frequency curves, raster plots.</text>
+    <text x="30" y="70" font-size="11.5" fill="#64748B">• Base64 Dynamic SVG: 9-region anatomy explorer, 8-stage live electrochemical signal animator, and real-time neural digital twin.</text>
+  </g>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%" style="background:#F8FAFC; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <rect x="30" y="25" width="940" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="60" y="62" font-size="20" font-weight="800" fill="#17243A">COMPUTATIONAL SIMULATION ENGINE — NUMERICAL INTEGRATION FLOWCHART</text>
+  <text x="710" y="61" font-size="12" font-weight="600" fill="#64748B">Forward Euler Differential Solver (dt = 0.1 ms)</text>
+
+  <!-- Flowchart Stages -->
+  <!-- Box 1: Start & Parameters -->
+  <g transform="translate(60, 115)">
+    <rect width="250" height="85" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" filter="url(#shadow)"/>
+    <text x="125" y="32" font-size="13" font-weight="800" fill="#2563EB" text-anchor="middle">1. INITIALIZE PARAMETERS</text>
+    <text x="125" y="52" font-size="11" fill="#64748B" text-anchor="middle">V_rest = -70 mV, V_thresh = -55 mV</text>
+    <text x="125" y="68" font-size="11" fill="#64748B" text-anchor="middle">tau_m = 20 ms, R_m = 10 MΩ, I_inj = 2 nA</text>
+  </g>
+
+  <line x1="310" y1="157" x2="365" y2="157" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Box 2: Time Discretization -->
+  <g transform="translate(370, 115)">
+    <rect width="260" height="85" rx="8" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5" filter="url(#shadow)"/>
+    <text x="130" y="32" font-size="13" font-weight="800" fill="#0EA5E9" text-anchor="middle">2. DISCRETIZE TIME GRID</text>
+    <text x="130" y="52" font-size="11" fill="#64748B" text-anchor="middle">t = [0.0, 0.1, 0.2, ..., duration] ms</text>
+    <text x="130" y="68" font-size="11" fill="#64748B" text-anchor="middle">N_steps = int(duration / dt) + 1</text>
+  </g>
+
+  <line x1="630" y1="157" x2="685" y2="157" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Box 3: Loop Start -->
+  <g transform="translate(690, 115)">
+    <rect width="250" height="85" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" filter="url(#shadow)"/>
+    <text x="125" y="32" font-size="13" font-weight="800" fill="#7C3AED" text-anchor="middle">3. BEGIN TIME STEP LOOP</text>
+    <text x="125" y="52" font-size="11" fill="#64748B" text-anchor="middle">for step i in range(1, N_steps):</text>
+    <text x="125" y="68" font-size="11" fill="#64748B" text-anchor="middle">current_time = i * dt</text>
+  </g>
+
+  <!-- Connect Box 3 down to Decision Diamond -->
+  <line x1="815" y1="200" x2="815" y2="245" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Box 4: Refractory Check -->
+  <g transform="translate(680, 245)">
+    <polygon points="135,0 270,55 135,110 0,55" fill="#FFFFFF" stroke="#D97706" stroke-width="2" filter="url(#shadow)"/>
+    <text x="135" y="50" font-size="12" font-weight="800" fill="#D97706" text-anchor="middle">In Absolute</text>
+    <text x="135" y="68" font-size="12" font-weight="800" fill="#D97706" text-anchor="middle">Refractory Period?</text>
+  </g>
+
+  <!-- If YES -> Clamped -->
+  <line x1="680" y1="300" x2="520" y2="300" stroke="#DC2626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="590" y="290" font-size="12" font-weight="700" fill="#DC2626">YES</text>
+
+  <g transform="translate(300, 260)">
+    <rect width="210" height="80" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="105" y="32" font-size="12" font-weight="700" fill="#991B1B" text-anchor="middle">Clamp Potential</text>
+    <text x="105" y="52" font-size="11" fill="#991B1B" text-anchor="middle">V[i] = V_reset (-70 mV)</text>
+    <text x="105" y="68" font-size="10" fill="#64748B" text-anchor="middle">is_refractory[i] = True</text>
+  </g>
+
+  <!-- If NO -> Integrate -->
+  <line x1="815" y1="355" x2="815" y2="395" stroke="#16A34A" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="825" y="380" font-size="12" font-weight="700" fill="#16A34A">NO</text>
+
+  <!-- Box 5: Euler Step -->
+  <g transform="translate(680, 395)">
+    <rect width="270" height="90" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" filter="url(#shadow)"/>
+    <text x="135" y="28" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">LEAKY INTEGRATOR STEP</text>
+    <text x="135" y="48" font-size="11" font-weight="600" fill="#166534" text-anchor="middle">dV = (dt / tau_m) * [-(V - V_rest) + R_m * I]</text>
+    <text x="135" y="68" font-size="11" fill="#166534" text-anchor="middle">V[i] = V[i-1] + dV</text>
+  </g>
+
+  <!-- Connector from Euler Step to Spike Threshold Check -->
+  <line x1="680" y1="440" x2="560" y2="440" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Box 6: Threshold Crossing Decision Diamond -->
+  <g transform="translate(310, 385)">
+    <polygon points="120,0 240,55 120,110 0,55" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" filter="url(#shadow)"/>
+    <text x="120" y="50" font-size="12" font-weight="800" fill="#7C3AED" text-anchor="middle">V[i] &gt;=</text>
+    <text x="120" y="68" font-size="12" font-weight="800" fill="#7C3AED" text-anchor="middle">V_threshold?</text>
+  </g>
+
+  <!-- If YES -> Trigger Spike -->
+  <line x1="310" y1="440" x2="230" y2="440" stroke="#16A34A" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="260" y="430" font-size="12" font-weight="700" fill="#16A34A">YES</text>
+
+  <g transform="translate(40, 390)">
+    <rect width="180" height="100" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+    <text x="90" y="28" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">ACTION POTENTIAL</text>
+    <text x="90" y="48" font-size="10.5" fill="#92400E" text-anchor="middle">• Record spike_times[k]</text>
+    <text x="90" y="65" font-size="10.5" fill="#92400E" text-anchor="middle">• Set last_spike_time</text>
+    <text x="90" y="82" font-size="10.5" fill="#92400E" text-anchor="middle">• V[i] = V_reset</text>
+  </g>
+
+  <!-- Loop back and finish bar -->
+  <g transform="translate(40, 530)">
+    <rect width="920" height="85" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="10" height="85" rx="2" fill="#16A34A"/>
+    <text x="30" y="28" font-size="13.5" font-weight="700" fill="#17243A">4. POST-SIMULATION TELEMETRY CALCULATION &amp; METRICS</text>
+    <text x="30" y="50" font-size="11.5" fill="#64748B">• Firing Rate: f = (spike_count / duration_ms) * 1000 [Hz] | Analytical Ceiling: f_max = 1000 / t_ref [Hz]</text>
+    <text x="30" y="68" font-size="11.5" fill="#64748B">• Rheobase: I_rheo = (V_thresh - V_rest) / R_m = 1.5 nA | Inter-Spike Intervals (ISI): mean, std dev, CV</text>
+  </g>
+</svg>
