@@ -163,13 +163,8 @@ def generate_word_report(output_path: str):
 
     p_guide = doc.add_paragraph()
     p_guide.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r_g_lbl = p_guide.add_run("UNDER THE GUIDANCE OF:\n")
-    r_g_lbl.font.size = Pt(11)
-    r_g_lbl.bold = True
     r_guide = p_guide.add_run(
-        "[Faculty Mentor / Professor Name]\n"
         "Department of Biotechnology & Engineering\n"
-        "[University / Institute Name Placeholder]\n"
         f"Submission Date: {SUBMISSION_DEADLINE}\n"
     )
     r_guide.font.size = Pt(12)
@@ -191,10 +186,10 @@ def generate_word_report(output_path: str):
     p_sig = doc.add_paragraph()
     p_sig.paragraph_format.space_before = Pt(40)
     p_sig.add_run(
-        "_____________________________\t\t\t_____________________________\n"
-        "[Faculty Mentor Signature]\t\t\t[Head of Department Signature]\n"
-        "Project Supervisor\t\t\tDepartment of Biotechnology & Engineering\n"
-        "Date: _____________________\t\t\tDate: _____________________"
+        "_____________________________\n"
+        "[Head of Department Signature]\n"
+        "Department of Biotechnology & Engineering\n"
+        "Date: _____________________"
     )
     doc.add_page_break()
 
@@ -205,7 +200,7 @@ def generate_word_report(output_path: str):
     add_formatted_paragraph(
         doc,
         "We hereby declare that the project work presented in this report entitled \"NeuroBridge AI\" "
-        "has been carried out by us under the supervision of [Faculty Mentor Name]. We further declare that "
+        "has been carried out by our project team. We further declare that "
         "this work is original, has not been submitted in part or full to any other university or institution "
         "for the award of any degree or diploma, and does not violate any intellectual property or ethical guidelines."
     )
@@ -225,14 +220,7 @@ def generate_word_report(output_path: str):
     add_heading_1(doc, "ACKNOWLEDGEMENT")
     add_formatted_paragraph(
         doc,
-        "We express our profound gratitude to our project mentor, [Faculty Mentor Name], for their invaluable "
-        "guidance, constructive criticism, and continuous encouragement throughout the conception, modeling, "
-        "and implementation of NeuroBridge AI. Their expertise in computational neuroscience and biological systems "
-        "was instrumental in ensuring scientific responsibility and pedagogical rigor."
-    )
-    add_formatted_paragraph(
-        doc,
-        "We also extend our sincere thanks to the Head of the Department and the faculty members of "
+        "We extend our sincere thanks to the Head of the Department and the faculty members of "
         "[Department Name] for providing the computing infrastructure, resources, and supportive academic "
         "environment necessary to complete this software-based simulation project."
     )

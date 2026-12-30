@@ -375,21 +375,16 @@ def build_full_academic_report():
     r_meta.font.bold = True
     r_meta.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
 
-    # Student & Guide Table on Cover Page
-    tbl_cov = doc.add_table(rows=5, cols=2)
+    # Student Team Table on Cover Page
+    tbl_cov = doc.add_table(rows=5, cols=1)
     tbl_cov.alignment = WD_TABLE_ALIGNMENT.CENTER
-    cov_widths = [3.2, 3.2]
-    
+    cov_widths = [5.4]
+
     tbl_cov.rows[0].cells[0].text = "SUBMITTED BY:"
-    tbl_cov.rows[0].cells[1].text = "UNDER THE SUPERVISION OF:"
-    tbl_cov.rows[1].cells[0].text = "• [Student Name 1, Reg. No: 24BTR01001]\n  (System Architect & Lead Developer)"
-    tbl_cov.rows[1].cells[1].text = "• [Faculty Mentor Name]\n  Designation: Assistant Professor"
-    tbl_cov.rows[2].cells[0].text = "• [Student Name 2, Reg. No: 24BTR01002]\n  (Computational Modeling Specialist)"
-    tbl_cov.rows[2].cells[1].text = "  Department of Artificial Intelligence\n  and Data Engineering (AIDE)"
-    tbl_cov.rows[3].cells[0].text = "• [Student Name 3, Reg. No: 24BTR01003]\n  (Scientific Visualization Specialist)"
-    tbl_cov.rows[3].cells[1].text = "  Faculty of Engineering and Technology\n  Jain University, Bengaluru"
-    tbl_cov.rows[4].cells[0].text = "• [Student Name 4, Reg. No: 24BTR01004]\n  (QA Engineer & Documentation Specialist)"
-    tbl_cov.rows[4].cells[1].text = "  Email: [mentor.email@jainuniversity.ac.in]"
+    tbl_cov.rows[1].cells[0].text = "• [Student Name 1, Reg. No: 24BTR01001] — (System Architect & Lead Developer)"
+    tbl_cov.rows[2].cells[0].text = "• [Student Name 2, Reg. No: 24BTR01002] — (Computational Modeling Specialist)"
+    tbl_cov.rows[3].cells[0].text = "• [Student Name 3, Reg. No: 24BTR01003] — (Scientific Visualization Specialist)"
+    tbl_cov.rows[4].cells[0].text = "• [Student Name 4, Reg. No: 24BTR01004] — (QA Engineer & Documentation Specialist)"
     
     for row in tbl_cov.rows:
         for idx, cell in enumerate(row.cells):
@@ -409,7 +404,7 @@ def build_full_academic_report():
     # ==========================================================================
     add_h1(doc, "DECLARATION OF ORIGINAL WORK")
     add_body_p(doc, "We, the undersigned undergraduate students of the Department of Artificial Intelligence and Data Engineering, Faculty of Engineering and Technology, Jain University, Bengaluru, hereby declare that the Experiential Learning Activity project report entitled \"NeuroBridge AI — The Virtual Neuroscience Laboratory: Interactive Biological Neuron Simulation and Artificial Neural Network Comparison\" is an authentic record of our own scientific investigation and engineering development conducted during Semester 3 of the Academic Year 2026–2027.")
-    add_body_p(doc, "We affirm that the software platform, computational mathematical formulations, numerical integration algorithms, simulation engines, user interface design system, automated verification test suites, and academic analyses documented herein were conceptualized and developed by our project team under the guidance of our designated faculty mentor.")
+    add_body_p(doc, "We affirm that the software platform, computational mathematical formulations, numerical integration algorithms, simulation engines, user interface design system, automated verification test suites, and academic analyses documented herein were conceptualized and developed by our project team.")
     add_body_p(doc, "We further declare that this report does not contain any plagiarized material, fabricated experimental metrics, or unverified scientific claims. All external scientific literature, reference textbooks, mathematical theorems, open-source libraries, and foundational biophysical works have been duly acknowledged and cited in accordance with standard academic citation ethics.")
     
     # Signature Table
@@ -439,8 +434,7 @@ def build_full_academic_report():
     # 3. ACKNOWLEDGEMENT
     # ==========================================================================
     add_h1(doc, "ACKNOWLEDGEMENT")
-    add_body_p(doc, "The successful conceptualization, mathematical formulation, software engineering, and experimental verification of NeuroBridge AI would not have been possible without the invaluable guidance, scholarly mentorship, and institutional support provided by numerous individuals and academic leaders at Jain (Deemed-to-be University).")
-    add_body_p(doc, "First and foremost, we express our profound gratitude to our Course Instructor and Project Mentor, [Faculty Mentor Name], Assistant Professor, Department of Artificial Intelligence and Data Engineering, for providing visionary guidance, pedagogical clarity, and rigorous technical oversight throughout this Experiential Learning Activity in Biology for Engineering. Their deep insights into both cellular biophysics and machine learning architectures significantly enriched the scientific depth and practical utility of this software platform.")
+    add_body_p(doc, "The successful conceptualization, mathematical formulation, software engineering, and experimental verification of NeuroBridge AI would not have been possible without the institutional support provided by Jain (Deemed-to-be University).")
     add_body_p(doc, "We extend our sincere thanks to the Head of the Department, Department of Artificial Intelligence and Data Engineering, for providing world-class computational infrastructure, state-of-the-art laboratory facilities, and an intellectually vibrant environment that encourages interdisciplinary inquiry between biological sciences and advanced computing.")
     add_body_p(doc, "We also express our heartfelt appreciation to the Dean, Faculty of Engineering and Technology, and the university administration for integrating hands-on experiential learning activities into the undergraduate engineering curriculum. This experiential pedagogy has provided us with a unique opportunity to translate theoretical biophysical differential equations into accessible, interactive scientific software.")
     add_body_p(doc, "Finally, we thank our fellow classmates, laboratory staff, and peer reviewers who participated in testing the application, evaluating user workflows, and providing constructive feedback that substantially enhanced the visual polish, numerical stability, and accessibility of the final software platform.")

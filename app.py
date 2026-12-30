@@ -451,8 +451,7 @@ elif current_view == "About NeuroBridge AI":
                 1. <b>[Student Author 1 Name]</b> (Reg: <code>[REGISTER-001]</code>) — LIF Numerical Engine & Physical Validation<br>
                 2. <b>[Student Author 2 Name]</b> (Reg: <code>[REGISTER-002]</code>) — Streamlit Architecture & Plotly Waveforms<br>
                 3. <b>[Student Author 3 Name]</b> (Reg: <code>[REGISTER-003]</code>) — Biological Morphology & Dynamic Vector Anatomy<br>
-                4. <b>[Student Author 4 Name]</b> (Reg: <code>[REGISTER-004]</code>) — Artificial Perceptron Modeling, QA & Reporting<br><br>
-                <b>Faculty Project Supervisor:</b> <code>[Faculty Mentor Name / Department of Biotechnology]</code>
+                4. <b>[Student Author 4 Name]</b> (Reg: <code>[REGISTER-004]</code>) — Artificial Perceptron Modeling, QA & Reporting
             </div>
             """,
             class_name="neuro-card neuro-card-cyan"

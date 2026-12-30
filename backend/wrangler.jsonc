@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "neurobridge-ai-api",
+  "main": "src/main.py",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "python_workers"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ENVIRONMENT": "production",
+    "ALLOWED_ORIGINS": "https://your-vercel-app.vercel.app,http://localhost:3000"
+  }
+}

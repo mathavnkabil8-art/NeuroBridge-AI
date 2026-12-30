@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f5f8fc;
+    color: #17243a;
+  }
+
+  body {
+    @apply bg-neuro-canvas text-neuro-ink antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% -5%, rgba(37, 99, 235, 0.08), transparent 60%),
+      radial-gradient(ellipse 70% 45% at 88% 0%, rgba(124, 58, 237, 0.07), transparent 55%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .neuro-card {
+    @apply rounded-2xl border border-neuro-border bg-white shadow-card transition-all duration-200;
+  }
+
+  .neuro-card-hover {
+    @apply hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-card-hover;
+  }
+
+  .neuro-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold tracking-wide;
+  }
+
+  .neuro-input {
+    @apply w-full rounded-lg border border-neuro-border bg-white px-3 py-2 text-sm text-neuro-ink outline-none transition focus:border-neuro-blue focus:ring-2 focus:ring-blue-500/20;
+  }
+
+  .neuro-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-neuro-blue to-neuro-indigo px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-105 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .neuro-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-neuro-border bg-white px-5 py-2.5 text-sm font-semibold text-neuro-ink transition hover:border-blue-300 hover:bg-blue-50/40 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+}
+
+/* Scientific custom range slider */
+input[type="range"].neuro-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+input[type="range"].neuro-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+  cursor: pointer;
+}
+
+input[type="range"].neuro-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+  cursor: pointer;
+}

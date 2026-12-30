@@ -154,7 +154,7 @@ def generate_presentation(output_path: str):
     p3.space_after = Pt(12)
 
     p4 = tf.add_paragraph()
-    p4.text = f"Faculty Mentor: [Faculty Mentor Name] | Submission Deadline: {SUBMISSION_DEADLINE}"
+    p4.text = f"Submission Deadline: {SUBMISSION_DEADLINE}"
     p4.font.size = Pt(11.5)
     p4.font.color.rgb = COLOR_MUTED
 

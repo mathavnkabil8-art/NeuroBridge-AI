@@ -8,14 +8,14 @@ __pycache__/
 
 # Distribution / packaging
 .Python
-build/
+/build/
 develop-eggs/
-dist/
+/dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
 var/
@@ -50,6 +50,19 @@ nosetests.xml
 
 # Streamlit local secrets (keep .streamlit/config.toml tracked)
 .streamlit/secrets.toml
+
+# Full-stack web app (frontend & Cloudflare Worker backend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+backend/.venv/
+backend/.wrangler/
+backend/.dev.vars
+backend/.dev.vars.*
+!backend/.dev.vars.example
+!frontend/.env.example
 
 # Environment variables & sensitive credentials
 .env

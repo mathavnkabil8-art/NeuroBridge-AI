@@ -3,8 +3,7 @@
 **Course**: Biology for Engineering (Semester 3)  
 **Academic Year**: 2026-2027  
 **Submission Deadline**: 17 November 2026  
-**Authors**: [Student Author 1 Name], [Student Author 2 Name], [Student Author 3 Name], [Student Author 4 Name]  
-**Supervisor**: [Faculty Mentor Name]  
+**Authors**: [Student Author 1 Name], [Student Author 2 Name], [Student Author 3 Name], [Student Author 4 Name]
 
 ---
 
